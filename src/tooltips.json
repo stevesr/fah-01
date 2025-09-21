@@ -1,0 +1,117 @@
+{
+  "tth-01": {
+"title": "Free trial hand",
+"content": "Typically in partscore territory. Use this to get a feel for the Find-a-Hand interface." },
+
+"tth-02": {
+"title": "Should I open?",
+"content": "Good one for practicing the Rule of 20, the Rule of 22, 3rd- and 4th-seat opening rules, etc." },
+
+"tth-03": {
+"title": "Game? Or not?",
+"content": "Should you and partner bid all the way to game?" },
+
+"tth-04": {
+"title": "Slam? Or not?",
+"content": "Game-going, but should you and partner bid all the way to slam?" },
+
+"tth-05": {
+"title": "Preempt? Or not?",
+"content": "A long suit and not much else. Should you disrupt the opponents' bidding? Consider different vulnerability scenarios; it frequently affects your decision here." },
+
+"tth-06": {
+"title": "Blockbuster!",
+"content": "A powerhouse. For practicing your strong, forcing opener." },
+
+"tth-07": {
+"title": "1-suited hand",
+"content": "One long suit, and at least close to opening strength if not stronger." },
+
+"tth-08": {
+"title": "2-suited hand",
+"content": "10+ cards in two suits, and at least close to opening strength." },
+
+"tth-09": {
+"title": "Balanced, 15-19",
+"content": "Good strength, notrump shape." },
+
+"tth-10": {
+"title": "Balanced, 20+",
+"content": "Powerful hand. Notrump shape." },
+
+"tth-11": {
+"title": "16+, any shape",
+"content": "For strong club bidders. And anyone who competes against strong club bidders." },
+
+"tth-12": {
+"title": "Strong, unbalanced",
+"content": "Points, schmoints -- as Marty Bergen says. Usually a good trick-taker." },
+
+"tth-13": {
+"title": "Hercules 1-suiter",
+"content": "Or Superman. Once in a blue moon we are dealt a powerful trick-taker like this." },
+
+"tth-14": {
+"title": "Sorry, partner…",
+"content": "Weak. . .  but what if partner has a powerhouse? Sometimes we should eke out a response to her opening bid, just in case. (If partner would not open the North hand, swap it with West or East; then decide if you should respond.)" },
+
+"tth-15": {
+"title": "Yarborough",
+"content": "Zero high card points. No card higher than a nine. Very rare." },
+
+"tth-16": {
+"title": "Surprise me!",
+"content": "Could be anything." },
+
+"tta-01": {
+"title": "Welcome, bridge players!",
+"content": "Who wants to get better at bidding and planning the play? Bridge teachers want that for students. Most players want that for their partners. Some of us even want it for ourselves. This app gives you rapid examples of the common types of bridge hands, whether you are working on it with others, or practicing on your own. Just pick a hand type you'd like to see. You'll get one instantly. Then you can tweak it different ways. Or redeal another one like it. Or choose a different type. It's up to you.",
+"contentShort": "Pick a hand type, get it instantly. Practice bidding it or planning the play -- with your partner, with your students, or by yourself. Tweak or redeal as needed."
+ },
+
+"tta-02": {
+"title": "How it works",
+"content": "When you click one of the hand types, the following happens behind the scenes: a 52-card deck is randomly dealt into four hands, using the Fisher-Yates algorithm. Then each hand is examined to see if it matches the type you selected. If not, that shuffle-and-deal process is repeated until a match is found. That hand is then assigned to the South position. (Sometimes it takes hundreds of shuffle-and-deal attempts to find a match, but that seldom takes more than a few milliseconds.)",
+"contentShort": "Behind the scenes, all 52 cards are randomly dealt into 4 hands. If one of those matches the type you selected, it is assigned to South; if not, that process is repeated until a match is found."  
+},
+
+"tta-03": {
+"title": "About the author",
+"content": "60+ years ago, my grandmother introduced me to bridge, and it stuck with me. Although I took 40+ years off to have a career with a Fortune 50 corp, I've been retired for a while, and using my time to play and teach the game. Recently, AI got good enough at programming to help me put this app together. I hope it helps you, your partner, and your students get better faster. Thank you for giving this a try!  --Steve Conover",
+"contentShort": "Lifelong bridge player, recently retired. Built this app with AI to help players improve faster."
+},
+
+"tta-04": {
+"title": "Show/Hide hcp",
+"content": "Toggles the points on and off." },
+
+"tta-05": {
+"title": "Author and timestamp",
+"content": "self explanatory" },
+
+"tti-01": {
+"title": "Redeal 2 or 3 hands",
+"content": "What if the opponents' cards had been dealt differently? What if partner had been dealt a different hand?" },
+
+"tti-02": {
+"title": "Swap two hands",
+"content": "If partner had East's hand, how would the bidding go? How would you plan the play?" },
+
+"tti-03": {
+"title": "Screenshot!",
+"content": "What you see in the hand display area is converted to an image that goes into your download folder." },
+
+"tti-04": {
+"title": "Show only the hands indicated",
+"content": "Show all ('double dummy'); show only two; or show one at a time. Your choice." },
+
+"tta-98": {
+    "title": "Shuffle Attempts",
+    "content": "Just FYI, this is the number of times your device had to shuffle-and-deal all 52 cards in order to find a hand of the type you requested. It all happened behind the scenes in a fraction of a second."
+  },
+
+"tta-99": {
+    "title": "Never mind this",
+    "content": "This is known as the PBN representation of the hand on view (portable bridge notation) -- of interest mainly to computer programmers."
+  }
+}
