@@ -288,11 +288,6 @@ function Fah01() {
   // Tweak deal
   function tweakDeal(tweakId) {
     setTweakSel(tweakId); // Ensure tweak selection is updated
-    /* if (tweakId === "wne" && sel === "htyp01") {
-      // Disabled in free trial mode
-      console.log("Redeal W/N/E disabled in free trial mode");
-      return;
-    } */
 
     const newHands = [...hands];
     let affectedHands = [];
@@ -356,13 +351,13 @@ function Fah01() {
   const pats = [
     {
       id: "htyp01",
-      name: "Free trial hand",
+      name: "Partscore hand",
       chk: (hand) => {
         const hcpTotal = hcpCalc(hand);
         const c = { H: 0, D: 0, C: 0, S: 0 };
         hand.forEach((card) => c[card.slice(-1)]++);
         const hasAllSuits = Object.values(c).every((count) => count >= 1);
-        return hcpTotal >= 6 && hcpTotal <= 14 && hasAllSuits;
+        return hcpTotal >= 7 && hcpTotal <= 12 && hasAllSuits;
       },
     },
     {
@@ -1237,7 +1232,7 @@ function Fah01() {
         >
           <img
             src={sel === "htyp01" ? images.htyp01c : images.htyp01a}
-            alt="Free trial hand"
+            alt="Partscore hand"
           />
         </div>
         <div
