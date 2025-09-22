@@ -352,12 +352,15 @@ function Fah01() {
     {
       id: "htyp01",
       name: "Partscore hand",
-      chk: (hand) => {
-        const hcpTotal = hcpCalc(hand);
-        const c = { H: 0, D: 0, C: 0, S: 0 };
-        hand.forEach((card) => c[card.slice(-1)]++);
-        const hasAllSuits = Object.values(c).every((count) => count >= 1);
-        return hcpTotal >= 7 && hcpTotal <= 12 && hasAllSuits;
+      chk: (hands) => {
+        // Check that ALL four hands meet the criteria
+        return hands.every((hand) => {
+          const hcpTotal = hcpCalc(hand);
+          const c = { H: 0, D: 0, C: 0, S: 0 };
+          hand.forEach((card) => c[card.slice(-1)]++);
+          const hasAllSuits = Object.values(c).every((count) => count >= 1);
+          return hcpTotal >= 7 && hcpTotal <= 14 && hasAllSuits;
+        });
       },
     },
     {
@@ -654,7 +657,7 @@ function Fah01() {
               }
             }
           }
-        } else if (handType === "htyp16") {
+        } else if (handType === "htyp16" || handType === "htyp01") {
           if (pattern.chk(testHands)) {
             finalHands = testHands;
             found = true;
