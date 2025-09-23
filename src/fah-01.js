@@ -14,7 +14,7 @@ function Fah01() {
   const [currentPBN, setCurrentPBN] = useState("");
   /* const [previousPBN, setPreviousPBN] = useState(""); */
   const [lastAttempts, setLastAttempts] = useState(0);
-  const [showHcp, setShowHcp] = useState(true); // Initial state: visible
+  const [showHcp, setShowHcp] = useState(false); // Initial state: visible
   const [activeVisibilityButton, setActiveVisibilityButton] = useState("sho_s"); // Tracks active visibility button
   const [activeTooltipId, setActiveTooltipId] = useState(null); // Tracks active tooltip ID, null = none
 
