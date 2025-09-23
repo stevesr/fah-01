@@ -847,29 +847,31 @@ function Fah01() {
     }
   }, [activeTooltipId]);
 
-  // Initialize with random deal and show all hands
+  // Initialize with random deal and show South hand
   useEffect(() => {
     findMatch("htyp01");
-    // Show only South hand on startup
-    setVisibilities({
-      "spd-n": false,
-      "hrt-n": false,
-      "dmd-n": false,
-      "clb-n": false,
-      "spd-e": false,
-      "hrt-e": false,
-      "dmd-e": false,
-      "clb-e": false,
-      "spd-s": true,
-      "hrt-s": true,
-      "dmd-s": true,
-      "clb-s": true,
-      "spd-w": false,
-      "hrt-w": false,
-      "dmd-w": false,
-      "clb-w": false,
-    });
-    setActiveVisibilityButton("sho_all");
+    // Set South-only visibility after findMatch completes its animation
+    setTimeout(() => {
+      setVisibilities({
+        "spd-n": false,
+        "hrt-n": false,
+        "dmd-n": false,
+        "clb-n": false,
+        "spd-e": false,
+        "hrt-e": false,
+        "dmd-e": false,
+        "clb-e": false,
+        "spd-s": true,
+        "hrt-s": true,
+        "dmd-s": true,
+        "clb-s": true,
+        "spd-w": false,
+        "hrt-w": false,
+        "dmd-w": false,
+        "clb-w": false,
+      });
+      setActiveVisibilityButton("sho_s");
+    }, 600); // Wait slightly longer than findMatch's 500ms timeout
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
