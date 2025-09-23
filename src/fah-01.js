@@ -15,8 +15,7 @@ function Fah01() {
   /* const [previousPBN, setPreviousPBN] = useState(""); */
   const [lastAttempts, setLastAttempts] = useState(0);
   const [showHcp, setShowHcp] = useState(true); // Initial state: visible
-  const [activeVisibilityButton, setActiveVisibilityButton] =
-    useState("sho_all"); // Tracks active visibility button
+  const [activeVisibilityButton, setActiveVisibilityButton] = useState("sho_s"); // Tracks active visibility button
   const [activeTooltipId, setActiveTooltipId] = useState(null); // Tracks active tooltip ID, null = none
 
   const getTooltipContent = (tooltipId) => {
@@ -53,22 +52,22 @@ function Fah01() {
 
   // Visibility states for each of the 16 suit containers (true = visible)
   const [visibilities, setVisibilities] = useState({
-    "spd-n": true,
-    "hrt-n": true,
-    "dmd-n": true,
-    "clb-n": true,
-    "spd-e": true,
-    "hrt-e": true,
-    "dmd-e": true,
-    "clb-e": true,
+    "spd-n": false,
+    "hrt-n": false,
+    "dmd-n": false,
+    "clb-n": false,
+    "spd-e": false,
+    "hrt-e": false,
+    "dmd-e": false,
+    "clb-e": false,
     "spd-s": true,
     "hrt-s": true,
     "dmd-s": true,
     "clb-s": true,
-    "spd-w": true,
-    "hrt-w": true,
-    "dmd-w": true,
-    "clb-w": true,
+    "spd-w": false,
+    "hrt-w": false,
+    "dmd-w": false,
+    "clb-w": false,
   });
 
   // Tweak options
@@ -851,24 +850,24 @@ function Fah01() {
   // Initialize with random deal and show all hands
   useEffect(() => {
     findMatch("htyp01");
-    // Ensure all hands are visible on startup
+    // Show only South hand on startup
     setVisibilities({
-      "spd-n": true,
-      "hrt-n": true,
-      "dmd-n": true,
-      "clb-n": true,
-      "spd-e": true,
-      "hrt-e": true,
-      "dmd-e": true,
-      "clb-e": true,
+      "spd-n": false,
+      "hrt-n": false,
+      "dmd-n": false,
+      "clb-n": false,
+      "spd-e": false,
+      "hrt-e": false,
+      "dmd-e": false,
+      "clb-e": false,
       "spd-s": true,
       "hrt-s": true,
       "dmd-s": true,
       "clb-s": true,
-      "spd-w": true,
-      "hrt-w": true,
-      "dmd-w": true,
-      "clb-w": true,
+      "spd-w": false,
+      "hrt-w": false,
+      "dmd-w": false,
+      "clb-w": false,
     });
     setActiveVisibilityButton("sho_all");
     // eslint-disable-next-line react-hooks/exhaustive-deps
