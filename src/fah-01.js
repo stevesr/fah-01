@@ -51,6 +51,7 @@ function Fah01() {
   };
 
   // Visibility states for each of the 16 suit containers (true = visible)
+  // at start: South only
   const [visibilities, setVisibilities] = useState({
     "spd-n": false,
     "hrt-n": false,
